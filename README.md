@@ -6,8 +6,6 @@
 
 📍 Argentina · 🌎 Open to remote work
 
-[![Email](https://img.shields.io/badge/Email-denapoliconra@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:denapoliconra@gmail.com)
-[![Tricapi](https://img.shields.io/badge/Live_product-tricapi.com-0B1220?style=flat&logo=whatsapp&logoColor=25D366)](https://tricapi.com)
 
 </div>
 
